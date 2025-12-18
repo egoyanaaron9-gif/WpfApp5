@@ -1,0 +1,162 @@
+﻿<Window x:Class="WpfApp5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp5"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        
+        <TextBlock Text="Тест по географии"
+                   FontSize="22"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Grid.Row="0"
+                   Margin="0,0,0,15"/>
+
+        
+        <StackPanel Grid.Row="1">
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="1. Столица России:"/>
+                <RadioButton x:Name="Q1_A1" Content="Санкт-Петербург" GroupName="Q1"/>
+                <RadioButton x:Name="Q1_A2" Content="Москва" GroupName="Q1"/>
+                <RadioButton x:Name="Q1_A3" Content="Казань" GroupName="Q1"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="2. Самый большой океан:"/>
+                <RadioButton x:Name="Q2_A1" Content="Атлантический" GroupName="Q2"/>
+                <RadioButton x:Name="Q2_A2" Content="Тихий" GroupName="Q2"/>
+                <RadioButton x:Name="Q2_A3" Content="Индийский" GroupName="Q2"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="3. Какая страна находится в Европе?"/>
+                <RadioButton x:Name="Q3_A1" Content="Япония" GroupName="Q3"/>
+                <RadioButton x:Name="Q3_A2" Content="Франция" GroupName="Q3"/>
+                <RadioButton x:Name="Q3_A3" Content="Бразилия" GroupName="Q3"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="4. Самая высокая гора в мире:"/>
+                <RadioButton x:Name="Q4_A1" Content="Эверест" GroupName="Q4"/>
+                <RadioButton x:Name="Q4_A2" Content="Эльбрус" GroupName="Q4"/>
+                <RadioButton x:Name="Q4_A3" Content="Килиманджаро" GroupName="Q4"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="5. Самая длинная река в мире:"/>
+                <RadioButton x:Name="Q5_A1" Content="Амазонка" GroupName="Q5"/>
+                <RadioButton x:Name="Q5_A2" Content="Нил" GroupName="Q5"/>
+                <RadioButton x:Name="Q5_A3" Content="Янцзы" GroupName="Q5"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="6. Столица Франции:"/>
+                <RadioButton x:Name="Q6_A1" Content="Марсель" GroupName="Q6"/>
+                <RadioButton x:Name="Q6_A2" Content="Париж" GroupName="Q6"/>
+                <RadioButton x:Name="Q6_A3" Content="Лион" GroupName="Q6"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="7. На каком континенте находится Египет?"/>
+                <RadioButton x:Name="Q7_A1" Content="Африка" GroupName="Q7"/>
+                <RadioButton x:Name="Q7_A2" Content="Азия" GroupName="Q7"/>
+                <RadioButton x:Name="Q7_A3" Content="Европа" GroupName="Q7"/>
+            </StackPanel>
+
+           
+            <StackPanel Margin="0,5">
+                <TextBlock Text="8. Столица США:"/>
+                <RadioButton x:Name="Q8_A1" Content="Нью-Йорк" GroupName="Q8"/>
+                <RadioButton x:Name="Q8_A2" Content="Вашингтон" GroupName="Q8"/>
+                <RadioButton x:Name="Q8_A3" Content="Лос-Анджелес" GroupName="Q8"/>
+            </StackPanel>
+
+           
+            <StackPanel Margin="0,5">
+                <TextBlock Text="9. Самый большой остров в мире:"/>
+                <RadioButton x:Name="Q9_A1" Content="Гренландия" GroupName="Q9"/>
+                <RadioButton x:Name="Q9_A2" Content="Мадагаскар" GroupName="Q9"/>
+                <RadioButton x:Name="Q9_A3" Content="Исландия" GroupName="Q9"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="10. Страна с самым большим населением:"/>
+                <RadioButton x:Name="Q10_A1" Content="Индия" GroupName="Q10"/>
+                <RadioButton x:Name="Q10_A2" Content="США" GroupName="Q10"/>
+                <RadioButton x:Name="Q10_A3" Content="Китай" GroupName="Q10"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="11. Самое большое море:"/>
+                <RadioButton x:Name="Q11_A1" Content="Саргассово" GroupName="Q11"/>
+                <RadioButton x:Name="Q11_A2" Content="Балтийское" GroupName="Q11"/>
+                <RadioButton x:Name="Q11_A3" Content="Черное" GroupName="Q11"/>
+            </StackPanel>
+
+           
+            <StackPanel Margin="0,5">
+                <TextBlock Text="12. Страна кенгуру:"/>
+                <RadioButton x:Name="Q12_A1" Content="Австралия" GroupName="Q12"/>
+                <RadioButton x:Name="Q12_A2" Content="Канада" GroupName="Q12"/>
+                <RadioButton x:Name="Q12_A3" Content="ЮАР" GroupName="Q12"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="13. Самый большой материк:"/>
+                <RadioButton x:Name="Q13_A1" Content="Азия" GroupName="Q13"/>
+                <RadioButton x:Name="Q13_A2" Content="Африка" GroupName="Q13"/>
+                <RadioButton x:Name="Q13_A3" Content="Северная Америка" GroupName="Q13"/>
+            </StackPanel>
+
+            <!-- 14 -->
+            <StackPanel Margin="0,5">
+                <TextBlock Text="14. Самый маленький материк:"/>
+                <RadioButton x:Name="Q14_A1" Content="Австралия" GroupName="Q14"/>
+                <RadioButton x:Name="Q14_A2" Content="Европа" GroupName="Q14"/>
+                <RadioButton x:Name="Q14_A3" Content="Антарктида" GroupName="Q14"/>
+            </StackPanel>
+
+            
+            <StackPanel Margin="0,5">
+                <TextBlock Text="15. Страна пирамид:"/>
+                <RadioButton x:Name="Q15_A1" Content="Египет" GroupName="Q15"/>
+                <RadioButton x:Name="Q15_A2" Content="Мексика" GroupName="Q15"/>
+                <RadioButton x:Name="Q15_A3" Content="Италия" GroupName="Q15"/>
+            </StackPanel>
+
+        </StackPanel>
+
+       
+        <StackPanel Grid.Row="2" Margin="0,15,0,0">
+            <Button Content="Завершить тест"
+                    Height="40"
+                    Click="FinishTest_Click"/>
+
+            <TextBlock x:Name="ResultText"
+                       FontSize="16"
+                       HorizontalAlignment="Center"
+                       Margin="0,10,0,0"/>
+        </StackPanel>
+
+    </Grid>
+</Window>
